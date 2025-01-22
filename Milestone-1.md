@@ -1,2 +1,4 @@
-Welcome to the SYS-480 wiki!
-![escx](https://github.com/user-attachments/assets/ccb6de1e-b765-46e2-a421-607d5856c995)
+https://github.com/user-attachments/assets/61dbcff9-577c-449f-99eb-6a584b0b3604
+
+### ESXi 
+
