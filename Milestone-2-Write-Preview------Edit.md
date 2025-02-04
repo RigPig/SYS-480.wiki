@@ -74,6 +74,12 @@ Or from powershell:
 
 ![image](https://github.com/user-attachments/assets/f150dc1d-1bd3-4541-bbf4-755a90e136c2)
 
+## problem - kevin.local won't install
+
+- The error states that I need to be an admin, even though I am an admin
+
+![image](https://github.com/user-attachments/assets/8e0cfec7-a747-4cd0-9e29-0875731fc7de)
+
 
 5. install dns
 - A and PTR records for vcenter.kevin.local @10.0.17.3
