@@ -33,6 +33,10 @@
 
 ![image](https://github.com/user-attachments/assets/81e7b010-5fef-465e-a651-8272592730e4)
 
+- switch to manual updates 
+
+![image](https://github.com/user-attachments/assets/85c1eb5d-eef2-49b1-9dc1-bde5412363b7)
+
 - install updates 
 
 ![image](https://github.com/user-attachments/assets/20e8cd79-72f1-47b7-9ce0-d312fdeafcda)
