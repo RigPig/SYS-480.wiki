@@ -35,6 +35,6 @@
 
 - install updates 
 
-![image](https://github.com/user-attachments/assets/632b1615-e9b7-42ae-93e5-7d127a539722)
+![image](https://github.com/user-attachments/assets/20e8cd79-72f1-47b7-9ce0-d312fdeafcda)
 
 
