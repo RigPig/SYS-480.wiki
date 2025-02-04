@@ -77,8 +77,14 @@ Or from powershell:
 ## problem - kevin.local won't install
 
 - The error states that I need to be an admin, even though I am an admin
+- I ran powershell as administrator and it seemed to have worked 
 
 ![image](https://github.com/user-attachments/assets/8e0cfec7-a747-4cd0-9e29-0875731fc7de)
+
+![image](https://github.com/user-attachments/assets/79bc38d8-c5e3-43b9-91cb-c9160aa1cb71)
+
+
+
 
 
 5. install dns
