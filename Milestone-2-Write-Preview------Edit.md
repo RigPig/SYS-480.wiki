@@ -74,15 +74,15 @@ Or from powershell:
 
 ![image](https://github.com/user-attachments/assets/f150dc1d-1bd3-4541-bbf4-755a90e136c2)
 
-## problem - kevin.local won't install
-
-- The error states that I need to be an admin, even though I am an admin
-- I ran powershell as administrator and it seemed to have worked 
-
-![image](https://github.com/user-attachments/assets/8e0cfec7-a747-4cd0-9e29-0875731fc7de)
+## problem - kevin.local won't install / breaks my win server device
 
 ![image](https://github.com/user-attachments/assets/79bc38d8-c5e3-43b9-91cb-c9160aa1cb71)
 
+- All seems to be well, and it restarts:
+
+![image](https://github.com/user-attachments/assets/2f9910f8-68d1-45bf-8fcc-8d8b81d553e6)
+
+ and gives me  this 
 
 
 
