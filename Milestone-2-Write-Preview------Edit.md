@@ -1,0 +1,92 @@
+## Gonna start off my changing the server IP from dhcp to static
+
+# Windows Server
+
+![image](https://github.com/user-attachments/assets/7c788fed-1705-44bd-8869-ccdd461a4d42)
+
+> Win 11 Iso -> into ESXi datastore
+
+![image](https://github.com/user-attachments/assets/ae40bfef-cd2a-4cb6-a896-0c946bb714a5)
+
+> Annoying trying to get ISOs on the cyber.local shared drive onto my personal laptop 😒
+
+## Add VM
+
+> 4 gb RAM
+> 90 gb HDD
+   > thin provision
+> vm network adapter for now
+> datastore ISO
+
+
+![image](https://github.com/user-attachments/assets/7e228f74-bb63-4388-9241-64e257ffa643)
+
+> Windows Server on the provisioned hard drive
+
+![image](https://github.com/user-attachments/assets/720cc999-3eb8-49ec-ad25-d9e6cb71bfb1)
+
+## Audit mode to use sysprep (system preparation)
+
+> ctrl - shift - f3 on the admin creation screen
+
+- sysprep screen 
+
+![image](https://github.com/user-attachments/assets/81e7b010-5fef-465e-a651-8272592730e4)
+
+- switch to manual updates 
+
+![image](https://github.com/user-attachments/assets/85c1eb5d-eef2-49b1-9dc1-bde5412363b7)
+
+- install updates 
+
+![image](https://github.com/user-attachments/assets/20e8cd79-72f1-47b7-9ce0-d312fdeafcda)
+
+- wget the script, run it, snapshot
+
+- ssh from xubuntu box -> deployer@<IP-of-win-server>
+
+From powershell cli:
+
+1. Add the Administrative user password
+
+![image](https://github.com/user-attachments/assets/9a90d7b4-0ab1-40ff-b780-1c593f7f4658)
+
+![image](https://github.com/user-attachments/assets/e9ee7b91-1855-4351-954e-be4ec7df677d)
+
+2. Give new network adapter an ip of 10.0.17.4/24 and a hostname of dc1
+   - DNS and gateway pointing to vyos 10.0.17.2 initially
+
+`sconfig` -> network settings
+
+![image](https://github.com/user-attachments/assets/90897526-1463-43ed-9d52-c6da7727c962)
+
+Or from powershell:
+`# Set IP Address`
+`New-NetIPAddress -InterfaceAlias "Ethernet" -IPAddress 10.0.17.4 -PrefixLength 24 -DefaultGateway 10.0.17.2`
+
+
+
+3. rename computer
+ 
+`Rename-Computer -NewName "dc1-kevin" -Restart`
+
+4. install adds (kevin.local)
+
+![image](https://github.com/user-attachments/assets/f150dc1d-1bd3-4541-bbf4-755a90e136c2)
+
+
+5. install dns
+- A and PTR records for vcenter.kevin.local @10.0.17.3
+- 480-fw as 10.0.17.2
+- xubuntu-wan at 10.0.17.100
+- dc1 PTR at 10.0.17.4
+
+6. enable remote desktop
+
+7. install dhcp services
+  - scope from 10.0.17.101-150
+  - router 10.0.17.2
+ -dns 10.0.17.4
+
+8. named domain admin
+
