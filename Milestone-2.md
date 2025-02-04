@@ -25,3 +25,16 @@
 
 ![image](https://github.com/user-attachments/assets/720cc999-3eb8-49ec-ad25-d9e6cb71bfb1)
 
+## Audit mode to use sysprep (system preparation)
+
+> ctrl - shift - f3 on the admin creation screen
+
+- sysprep screen 
+
+![image](https://github.com/user-attachments/assets/81e7b010-5fef-465e-a651-8272592730e4)
+
+- install updates 
+
+![image](https://github.com/user-attachments/assets/632b1615-e9b7-42ae-93e5-7d127a539722)
+
+
