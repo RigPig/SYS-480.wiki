@@ -84,6 +84,10 @@ Or from powershell:
 
  and gives me  this 
 
+- Was thinking that maybe DHCP is a requirement, so I fell back on a snapshot and tried to install that first, didn't work
+
+- Going to fall back on an even further snapshot and sysprep again
+
 
 
 
