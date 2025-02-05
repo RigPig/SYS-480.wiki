@@ -10,3 +10,8 @@
 
 ![image](https://github.com/user-attachments/assets/69b21de2-a64f-4bef-8f7a-768997c8a1ce)
 
+-Bring up the vcenter installer via terminal
+
+-note the directory and install package
+
+![image](https://github.com/user-attachments/assets/aca2dd03-5f60-43aa-8501-643408c499c0)
