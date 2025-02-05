@@ -34,9 +34,20 @@
 
 ![{BE7105EB-EE3F-4276-A6E5-20A79C1B3527}](https://github.com/user-attachments/assets/65081973-e3b7-4550-8bee-5d59b6a50ad6)
 
-
 - Note the port 
 
 ![{80E5FD7A-A661-4548-BFA5-4F205FE4C7D0}](https://github.com/user-attachments/assets/7e17e9fb-5900-4e83-83cb-0be5f33615fd)
+
+## Setup
+
+- Note the NTP server
+
+> I changed it to sync with my ESXi host
+
+![{ED3B0982-E46C-49D0-970A-D048D80F724B}](https://github.com/user-attachments/assets/43df61ba-a9ff-4057-8e30-002827a7b1d5)
+
+- Note the SSO, later I will configure a SSO linked to my AD domain, kevin.local
+
+![{339DA209-ECBC-469D-A88F-3004EAA5251C}](https://github.com/user-attachments/assets/d1ec4bec-bcf5-4a54-8db6-a35c87508826)
 
 
