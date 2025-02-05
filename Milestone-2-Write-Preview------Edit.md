@@ -88,8 +88,7 @@ Or from powershell:
 
 - Going to fall back on an even further snapshot and sysprep again
 
-
-
+- I sysprepped again and made sure I didn't screw the script up and AD DS works now
 
 5. install dns
 - A and PTR records for vcenter.kevin.local @10.0.17.3
