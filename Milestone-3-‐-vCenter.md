@@ -1,5 +1,7 @@
 [SYS-350](https://github.com/RigPig/SYS-350/wiki/Milestone-2-%E2%80%90-AD,-vCenter,-and-SSO-Integration) - A previous installation of vCenter if I need reference
 
+- Note this is a new vcenter version from the last time I worked with it
+
 - Vcenter ISO -> Hypervisor datastore
 
 ![{682AA08A-3148-4DEC-A704-AE74582207E7}](https://github.com/user-attachments/assets/cef724b2-23d6-4e97-b682-838629ed008c)
