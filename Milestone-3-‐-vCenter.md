@@ -15,3 +15,12 @@
 -note the directory and install package
 
 ![image](https://github.com/user-attachments/assets/aca2dd03-5f60-43aa-8501-643408c499c0)
+
+## vCenter Server Installer
+
+- Good GUI with 8 steps
+
+![{96D6CDE8-27BA-4434-86D1-4A1CFF4A4368}](https://github.com/user-attachments/assets/c1992b3e-6968-4c8d-ac38-fdbd97c9cc24)
+
+
+
