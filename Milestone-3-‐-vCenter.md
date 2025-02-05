@@ -50,4 +50,11 @@
 
 ![{339DA209-ECBC-469D-A88F-3004EAA5251C}](https://github.com/user-attachments/assets/d1ec4bec-bcf5-4a54-8db6-a35c87508826)
 
+- Login to vSphere client UI
+
+- Add my ESXi host
+
+- It remembers my setup 😄 
+![{E5ECDC37-9AE6-4F5E-A6B5-6C0F424E6AE4}](https://github.com/user-attachments/assets/4f43fb67-5ae0-4aa6-bcd9-1d4cb9b0425c)
+
 
