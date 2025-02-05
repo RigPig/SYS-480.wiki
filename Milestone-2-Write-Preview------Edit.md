@@ -96,12 +96,40 @@ Or from powershell:
 - xubuntu-wan at 10.0.17.100
 - dc1 PTR at 10.0.17.4
 
+![image](https://github.com/user-attachments/assets/2f66c7b1-8690-4891-9971-6eda27b40dfd)
+
+![image](https://github.com/user-attachments/assets/16ffa6aa-93b5-44f1-b52b-6b8e7152f151)
+
+
 6. enable remote desktop
 
+![image](https://github.com/user-attachments/assets/aa7d9598-9b97-4a25-a0d1-697effbc0de8)
+
 7. install dhcp services
+
+>  Install the DHCP Server role:
+
+![image](https://github.com/user-attachments/assets/582997ab-8421-465d-8e63-119ebb0e9270)
+
   - scope from 10.0.17.101-150
   - router 10.0.17.2
  -dns 10.0.17.4
 
+1. Configure DHCP Scope:
+
+![image](https://github.com/user-attachments/assets/af58d37d-1e85-4104-a5a8-e56f1f38633c)
+
+2. Configure scope options:
+
+![image](https://github.com/user-attachments/assets/cf36ca5b-b194-49a6-a5ec-74584749d406)
+
 8. named domain admin
+
+1. Creation:
+
+![image](https://github.com/user-attachments/assets/1620d458-6e3f-400f-8a30-2f5628cbb28b)
+
+2. Add to group:
+
+![image](https://github.com/user-attachments/assets/449eb355-3f6f-44c1-942d-8fce4f14d134)
 
