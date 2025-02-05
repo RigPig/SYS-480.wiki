@@ -6,4 +6,7 @@
 
 - ISO -> boot into my xubuntu device
 
-![image](https://github.com/user-attachments/assets/5352d34a-6c30-4d41-81c3-5f4662a3f9fd)
+-Snapshot beforehand
+
+![image](https://github.com/user-attachments/assets/69b21de2-a64f-4bef-8f7a-768997c8a1ce)
+
