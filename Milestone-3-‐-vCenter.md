@@ -20,7 +20,16 @@
 
 - Good GUI with 8 steps
 
+- 2 stages, Deployment and Setup
+
+## Deployment
+
 ![{96D6CDE8-27BA-4434-86D1-4A1CFF4A4368}](https://github.com/user-attachments/assets/c1992b3e-6968-4c8d-ac38-fdbd97c9cc24)
 
+- Note default gateway of my vyos firewall
+
+- Note DNS to my newly setup AD device
+
+![{BE7105EB-EE3F-4276-A6E5-20A79C1B3527}](https://github.com/user-attachments/assets/65081973-e3b7-4550-8bee-5d59b6a50ad6)
 
 
