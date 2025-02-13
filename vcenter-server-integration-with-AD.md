@@ -1,3 +1,7 @@
+
+https://github.com/user-attachments/assets/f612c5cf-e1bc-4ec0-b5bf-29792504d1cf
+
+
 In the administration tab of my vcenter server I can configure my AD and SSO
 
 ![image](https://github.com/user-attachments/assets/c78ccaee-8d51-4615-ad84-c9570d93a5eb)
