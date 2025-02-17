@@ -1,4 +1,4 @@
-# Initial Roadblock
+##  Initial Roadblock
 
 * I am coming back to this fresh from a week. My Active Directory SSO has stopped working
 
@@ -20,4 +20,8 @@
 
 ![image](https://github.com/user-attachments/assets/80ff7b6d-76f1-4690-8261-b1d8c9cc6db8)
 
+# PowerCLI and Ansible
 
+- [Xubuntu dependencies for powercli and ansible](https://greenmountaincyber.com/docs/topics/vmware/powercli/xubuntu-dependencies/) -> download onto my xubuntu controller
+
+# 
