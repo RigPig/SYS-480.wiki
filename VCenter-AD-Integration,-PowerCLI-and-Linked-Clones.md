@@ -24,4 +24,33 @@
 
 - [Xubuntu dependencies for powercli and ansible](https://greenmountaincyber.com/docs/topics/vmware/powercli/xubuntu-dependencies/) -> download onto my xubuntu controller
 
-# 
+## Roadblock 2 - Xubuntu Controller can't access external DNS
+
+- No going to google or greenmountaincyber to get these dependencies 
+
+- Added DNS forwards on my AD DHCP server
+
+![image](https://github.com/user-attachments/assets/e2f83b93-2010-45c3-a99b-1c9db596cf42)
+
+- Ok back on track
+
+> Note the variable storage in powershell to make things a bit easier
+
+![image](https://github.com/user-attachments/assets/7d4f48a7-c4fd-4730-ad92-3b4a004c05ff)
+
+> This is pretty neat and easy to setup
+
+![image](https://github.com/user-attachments/assets/9f9b2dd3-1b3a-4e61-a80b-8c30c2ea94cc)
+
+- Note my goal from here on out. I want these VMs as their own independent standalone bases for future use.
+
+> {0} is a placeholder that gets replaced by $vm.name
+> .linked is a suffix added to the formatted string.
+![image](https://github.com/user-attachments/assets/a3d499a1-e6a2-442b-a11c-2baebafe00f9)
+
+
+
+
+
+
+
