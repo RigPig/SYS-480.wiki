@@ -45,6 +45,7 @@
 - Note my goal from here on out. I want these VMs as their own independent standalone bases for future use.
 
 > {0} is a placeholder that gets replaced by $vm.name
+
 > .linked is a suffix added to the formatted string.
 ![image](https://github.com/user-attachments/assets/a3d499a1-e6a2-442b-a11c-2baebafe00f9)
 
