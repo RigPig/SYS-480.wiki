@@ -55,7 +55,7 @@
 
 > Think about the use case of this sort of automation. An enterprise can rapidly deliver sysprepped and ready to go systems to be used. Availability uptime and creation is greatly increased.
 
-
+- We can remove the initial linked VM I created, because I now have my fresh windows server and do not need to make any more linked clones of it. 
 
 
 
