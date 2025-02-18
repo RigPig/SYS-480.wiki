@@ -49,6 +49,9 @@
 > .linked is a suffix added to the formatted string.
 ![image](https://github.com/user-attachments/assets/a3d499a1-e6a2-442b-a11c-2baebafe00f9)
 
+- Putting all of the variables of my vsphere objects to create a linked clone of my windows server
+
+![image](https://github.com/user-attachments/assets/ca51e3b4-76f2-49ca-a79c-16e399299464)
 
 
 
